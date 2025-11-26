@@ -29,7 +29,7 @@ Here are a few takeaways from building this repository:
 
 Here's a quick breakdown of this repository: it's basically a one-stop shop for everything LLM related. We're talking the full stack here, covering the nitty-gritty of low-level training all the way up to high-level applications you can actually use. All these resources were gathered from open-source materials found online—long live open source.
 
-### 1. 🔥 Core Training & RLHF (Alignment)
+### 1. Core Training & RLHF (Alignment)
 *The most hardcore and cutting-edge section, focusing on making models "smarter".*
 
 *   **`grpo_from_scratch`** 
@@ -57,7 +57,7 @@ Here's a quick breakdown of this repository: it's basically a one-stop shop for 
 *   **`train_qwen3_next_from_scratch`**
     *   **What is it**: Experimental reproduction/prediction of the next-generation Qwen architecture.
 
-### 3. 💧 Knowledge Distillation
+### 3. Knowledge Distillation
 *How to transfer the capabilities of a giant teacher to a small student.*
 
 *   **`knowledge_distillation_llm`**: Teaching small models to mimic the output distribution (logits) of large models.
